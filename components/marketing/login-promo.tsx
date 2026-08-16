@@ -1,9 +1,6 @@
 'use client';
 
-import {
-    ArrowLeft01Icon,
-    ArrowRight01Icon,
-} from '@hugeicons/core-free-icons';
+import { ArrowLeft01Icon, ArrowRight01Icon } from '@hugeicons/core-free-icons';
 import { HugeiconsIcon } from '@hugeicons/react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import Link from 'next/link';
@@ -135,7 +132,7 @@ export function LoginPromo() {
                 </div>
 
                 <div className='mt-20! hidden justify-end 2xl:flex'>
-                 <PromoVideo /> 
+                    <PromoVideo />
                 </div>
 
                 <div className='flex items-center pt-10'>
@@ -167,10 +164,10 @@ export function LoginPromo() {
  * video loads (or if the file is missing). Enabled via SHOW_VIDEO_ONLY.
  */
 function VideoOnlyPanel() {
-    return (
+    return (    
         <div className='mk-hero-bg relative h-full overflow-hidden rounded-3xl'>
             <video
-                src='/media/video.mp4'
+                src='https://res.cloudinary.com/dsfms7jb4/video/upload/v1786856783/klein-curacao_xwvp5u.mp4'
                 autoPlay
                 muted
                 loop
@@ -179,7 +176,7 @@ function VideoOnlyPanel() {
                 aria-hidden='true'
                 className='absolute inset-0 size-full object-cover'
             />
-   {/*          <div
+            {/*          <div
                 className='pointer-events-none absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-black/10'
                 aria-hidden='true'
             /> */}

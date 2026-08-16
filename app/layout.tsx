@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from 'next';
 import { DM_Sans, Geist, IBM_Plex_Mono } from 'next/font/google';
 import { Toaster } from 'sonner';
 
-import { MarketingCursor } from '@/components/marketing/cursor';
 import { SITE_URL } from '@/lib/links';
 import './globals.css';
 
@@ -31,10 +30,7 @@ const DESCRIPTION =
 
 export const metadata: Metadata = {
     metadataBase: new URL(SITE_URL),
-    title: {
-        default: TITLE,
-        template: '%s | TripWheel',
-    },
+    title: { default: TITLE, template: '%s | TripWheel' },
     description: DESCRIPTION,
     applicationName: 'TripWheel',
     keywords: [
@@ -70,8 +66,8 @@ export const metadata: Metadata = {
         index: true,
         follow: true,
         googleBot: {
-            'index': true,
-            'follow': true,
+            index: true,
+            follow: true,
             'max-image-preview': 'large',
             'max-snippet': -1,
             'max-video-preview': -1,
@@ -89,14 +85,17 @@ export default function RootLayout({
     children,
 }: Readonly<{ children: React.ReactNode }>) {
     return (
-        <html suppressHydrationWarning
+        <html
+            suppressHydrationWarning
             lang='en'
+            data-scroll-behavior='smooth'
             className={`${dmSans.variable} ${geist.variable} ${plexMono.variable} antialiased`}>
             <body className='marketing-root min-h-screen font-sans'>
-               {/*  <MarketingCursor /> */}
+                {/*  <MarketingCursor /> */}
                 {children}
                 <Toaster richColors position='bottom-right' />
             </body>
         </html>
     );
 }
+
